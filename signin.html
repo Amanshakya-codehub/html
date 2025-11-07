@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-image: linear-gradient(0deg, rgb(79, 213, 79), rgb(96, 197, 255));
+      font-family: "Poppins", sans-serif;
+      height: 100vh;
+      color: #222;
+    }
+
+
+    /* Form Section */
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+    }
+
+    form {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      width: 350px;
+      text-align: center;
+    }
+
+    form h1 {
+      margin-bottom: 25px;
+      color: #ea0707;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin: 10px 0 5px 0;
+      font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #999;
+      outline: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+   
+    #submit {
+      background: rgb(0, 162, 255);
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 8px;
+      font-size: 17px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+   
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+ 
+  <!-- Sign-In Form -->
+  <div class="container">
+    <form>
+      <h1>Sign In</h1>
+      <label>First Name</label>
+      <input type="text" placeholder="Enter your first name" required />
+
+      <label>Last Name</label>
+      <input type="text" placeholder="Enter your last name" required />
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter your email" required />
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter your password" required />
+
+      <input type="submit" value="Submit" id="submit" />
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(45deg, rgb(87, 177, 230), blue);
+      color: white;
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+      border-radius: 12px;
+      margin: 20px;
+    }
+
+    .navbar a.logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #ffdd57;
+      text-decoration: none;
+    }
+
+    .navlinks {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .navlinks a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navlinks a:hover {
+      color: #ffdd57;
+    }
+
+    .btns {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      background: #ffdd57;
+      color: black;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffe98a;
+    }
+
+    /* Hero Section */
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 8%;
+      flex-wrap: wrap;
+    }
+
+    .leftside {
+      flex: 1 1 400px;
+    }
+
+    .leftside h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .leftside p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      max-width: 500px;
+    }
+
+    .rightside {
+      flex: 1 1 400px;
+      text-align: center;
+    }
+
+    .rightside img {
+      width: 350px;
+      max-width: 90%;
+    }
+
+    /* About Section */
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 80px auto;
+      width: 80%;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+    }
+
+    .about-left,
+    .about-right {
+      flex: 1 1 400px;
+      padding: 50px;
+    }
+
+    .about-left h1 {
+      font-size: 2.5rem;
+      color: #ffdd57;
+      margin-bottom: 15px;
+    }
+
+    .about-left h3 {
+      color: #dcdcdc;
+      margin-bottom: 20px;
+    }
+
+    .about-left p {
+      color: #eaeaea;
+      line-height: 1.8;
+    }
+
+    .about-right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .about-right::before {
+      content: "Your Image Here";
+      color: #ccc;
+      font-style: italic;
+    }
+
+    /* Services */
+    .services {
+      text-align: center;
+      padding: 80px 10%;
+    }
+
+    .services h1 {
+      font-size: 2.8rem;
+      color: #ffdd57;
+      margin-bottom: 15px;
+    }
+
+    .services p {
+      color: #f0f0f0;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+
+    .service-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      transition: 0.4s;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .card h3 {
+      color: #ffdd57;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .leftside h1 {
+        font-size: 2rem;
+      }
+
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="#" class="logo">Aman</a>
+    <ul class="navlinks">
+      
+      
+      <li><a href="#">About</a></li>
+<li><a href="#">Contact Us</a></li>
+
+    </ul>
+    <div class="btns">
+      <button class="nav"><a href="signin.html">Sign </a></button>
+     <button class="nav"><a href="login.html"> Login</a></button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="leftside">
+      <h1>Good Day 🌞</h1>
+      <p>
+        I’m Aman — a passionate B.Tech CSE student who loves coding, creativity,
+        and continuous learning. I believe every day is a new chance to build
+        something amazing.
+      </p>
+    </div>
+    <div class="rightside">
+      <img src="sysadmin_03-removebg-preview.png" alt="Coding Image" />
+    </div>
+  </div>
+
+  <section class="about-container">
+    <div class="about-left">
+      <h1>About Me</h1>
+      <h3>Hey, I'm Aman — B.Tech CSE Student & Fitness Enthusiast 💻💪</h3>
+      <p>
+        I’m passionate about coding, technology, and creativity. Currently
+        pursuing my B.Tech in Computer Science Engineering, I aim to become a
+        skilled full-stack developer and make an impact through innovative
+        projects. When I’m not coding, I love spending time at the gym and
+        exploring ways to grow personally and professionally.
+      </p>
+    </div>
+    <div class="about-right"></div>
+  </section>
+
+  <section class="services" id="services">
+    <h1>My Services</h1>
+    <p>Here’s what I love doing and can help you with 💼</p>
+
+    <div class="service-box">
+      <div class="card">
+        <h3>💻 Full Stack Development</h3>
+        <p>
+          I build responsive and dynamic websites using HTML, CSS, JavaScript,
+          React, and Node.js. Clean code & modern UI is my focus.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🎬 Video Editing</h3>
+        <p>
+          I create cinematic, engaging, and professional edits for YouTube,
+          Instagram, and PR campaigns — bringing stories to life.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>💪 Fitness Coaching</h3>
+        <p>
+          With a passion for fitness, I guide others to adopt healthy habits,
+          effective workouts, and sustainable diets.
+        </p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+
